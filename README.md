@@ -1,7 +1,5 @@
 # 📘 Aide au commande
 
-**Examen de 2 h (semaine 50) :** installation d'une VM Debian, paquets, utilisateurs et droits, Apache + PHP, arborescence web, commandes d'administration, alias et PATH, script Bash.
-
 > **Comment lire cette fiche :** les blocs gris sont des commandes à taper. Ce qui suit un `#` est une explication : inutile de le taper. Sur GitHub, l'icône 📋 en haut à droite de chaque bloc copie la commande.
 
 👉 Ordre à suivre le jour J : [CHECKLIST.md](CHECKLIST.md)
