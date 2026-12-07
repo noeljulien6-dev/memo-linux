@@ -1,0 +1,14 @@
+# Exemple de /etc/network/interfaces avec IP fixe
+# Remplace enp0s3 par le nom de ta carte (commande : ip a)
+# et les adresses par celles de l'énoncé.
+# Puis : systemctl restart networking
+
+source /etc/network/interfaces.d/*
+
+auto lo
+iface lo inet loopback
+
+auto enp0s3
+iface enp0s3 inet static
+    address 192.168.1.50/24
+    gateway 192.168.1.1

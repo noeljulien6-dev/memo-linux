@@ -1,0 +1,11 @@
+# Lignes à coller à la fin de ~/.bashrc (nano ~/.bashrc)
+# Puis : source ~/.bashrc
+
+alias ll='ls -alF'
+alias la='ls -A'
+alias maj='sudo apt update && sudo apt upgrade -y'
+alias www='cd /var/www/html'
+alias logs='sudo tail -f /var/log/apache2/error.log'
+
+# Ajoute ~/bin au PATH pour lancer ses scripts de n'importe où
+export PATH="$PATH:$HOME/bin"
