@@ -1,4 +1,4 @@
-# 📘 Révision examen TP Debian
+# 📘 Aide au commande
 
 **Examen de 2 h (semaine 50) :** installation d'une VM Debian, paquets, utilisateurs et droits, Apache + PHP, arborescence web, commandes d'administration, alias et PATH, script Bash.
 
